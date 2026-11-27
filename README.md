@@ -76,7 +76,7 @@ https://github.com/Shambhavi-Vashisth/Bank-Marketing-ML-Classification
 | Decision Tree | 0.8586 | 0.6942 | 0.4032 | 0.4808 | 0.4386 | 0.3602 |
 | KNN | 0.8840 | 0.7692 | 0.4872 | 0.1827 | 0.2657 | 0.2477 |
 | Naive Bayes | 0.8210 | 0.7881 | 0.3092 | 0.4519 | 0.3672 | 0.2737 |
-| Random Forest (Ensemble) | 0.8895 | 0.8940 | 0.5417 | 0.2500 | 0.3421 | 0.3167 |
+| Random Forest (Ensemble) | 0.8884 | 0.8939 | 0.5306 | 0.2500 | 0.3399 | 0.3119 |
 
 ### Graphical Representation
 
