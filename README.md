@@ -123,7 +123,7 @@ use information available after the marketing call.
 
    pip install -r requirements.txt
 
-3. Open Bank_Marketing_Classification.ipynb
+3. Open model/Bank_Marketing_Classification.ipynb
    in Jupyter Notebook.
 4. Execute all cells sequentially.
 5. Review the evaluation metrics and generated graphs.
